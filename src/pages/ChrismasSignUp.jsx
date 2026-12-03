@@ -213,9 +213,9 @@ const ChristmasSignUp = ({ mobile }) => {
           <a
             className="xmas-when-link xmas-when-date"
             href={`${import.meta.env.BASE_URL}christmas-party.ics`}
-            aria-label="Add December 20, 2026 at 6:00 PM to your calendar"
+            aria-label="Add December 21, 2026 at 6:00 PM to your calendar"
           >
-            <span>December 20, 2026</span>
+            <span>December 21, 2026</span>
             <span className="xmas-when-time">6:00 PM</span>
             <i className="bi bi-calendar-plus xmas-when-icon" aria-hidden="true"></i>
           </a>
